@@ -1,0 +1,29 @@
+[
+    {
+        "chunk_id": 0,
+        "text": "Generative AI is a branch of artificial intelligence that focuses on generating new content such as text, images, audio, video, and code. Large Language Models are neural networks trained on large amounts of text data. They learn patterns in language and generate responses by predicting the next token based on previous context. Retrieval-Augmented Generation combines information retrieval with generative AI. It retrieves relevant information from external documents and provides that information to a language model as context before generating an answer. Popular applications of Generative AI include AI chatbots, coding assistants, document summarization, image generation, and intelligent virtual assistants.",
+        "metadata": {
+            "source": "generative_ai.txt",
+            "file_path": "documents\\generative_ai.txt",
+            "chunk_id": 0
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "answer. Popular applications of Generative AI include AI chatbots, coding assistants, document summarization, image generation, and intelligent virtual assistants.",
+        "metadata": {
+            "source": "generative_ai.txt",
+            "file_path": "documents\\generative_ai.txt",
+            "chunk_id": 1
+        }
+    },
+    {
+        "chunk_id": 0,
+        "text": "Machine Learning is a subset of Artificial Intelligence that enables computers to learn patterns from data without being explicitly programmed for every task. The three major types of machine learning are supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labelled datasets. Unsupervised learning discovers hidden patterns in unlabelled data. Reinforcement learning trains an agent through rewards and penalties. Common machine learning algorithms include linear regression, logistic regression, decision trees, random forests, support vector machines, and K-means clustering.",
+        "metadata": {
+            "source": "machine_learning.txt",
+            "file_path": "documents\\machine_learning.txt",
+            "chunk_id": 0
+        }
+    }
+]

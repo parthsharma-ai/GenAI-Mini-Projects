@@ -1,0 +1,5 @@
+Machine Learning is a subset of Artificial Intelligence that enables computers to learn patterns from data without being explicitly programmed for every task.
+
+The three major types of machine learning are supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labelled datasets. Unsupervised learning discovers hidden patterns in unlabelled data. Reinforcement learning trains an agent through rewards and penalties.
+
+Common machine learning algorithms include linear regression, logistic regression, decision trees, random forests, support vector machines, and K-means clustering.
