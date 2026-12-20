@@ -84,21 +84,4 @@ Each project follows a structured development process:
 4. **Test and Validate** — Write tests, handle edge cases, debug failures, and improve reliability.
 5. **Document and Refine** — Maintain clear documentation and improve the implementation through experimentation.
 
-## Repository Structure
-
-Each project is organized into its own numbered directory containing the implementation, source code, tests, dependencies, and project-specific documentation.
-
-```text
-GenAI-Mini-Projects/
-│
-├── 01-Mini-LLM-From-Scratch/
-│
-├── 02-Text-Tokenization-and-Embeddings/
-│
-├── 03-Advanced-Semantic-Search-Engine/
-│
-├── 04-RAG-Document-QA-System/
-│
-├── 05-Document-Question-Answering-System/
-│
-├── 06-RAG
+ 
