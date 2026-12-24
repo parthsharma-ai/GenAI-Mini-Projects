@@ -1,0 +1,11 @@
+
+pymupdf
+python-docx
+openpyxl
+pytest
+sentence-transformers
+numpy
+chromadb
+google-genai
+python-dotenv
+streamlit

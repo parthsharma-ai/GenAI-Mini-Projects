@@ -1,0 +1,4 @@
+Artificial Intelligence is transforming modern industries.
+Retrieval Augmented Generation combines information retrieval with language models.
+Vector databases store embeddings and enable semantic similarity search.
+Sentence Transformers generate numerical representations of text.
