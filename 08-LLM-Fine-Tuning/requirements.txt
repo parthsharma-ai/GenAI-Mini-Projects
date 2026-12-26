@@ -1,0 +1,16 @@
+
+torch
+transformers
+datasets
+peft
+trl
+accelerate
+evaluate
+scikit-learn
+pandas
+numpy
+sentencepiece
+protobuf
+python-dotenv
+streamlit
+pytest
