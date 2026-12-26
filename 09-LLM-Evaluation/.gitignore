@@ -1,0 +1,48 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model and cache files
+.cache/
+cache/
+models/
+*.safetensors
+*.bin
+
+# Generated reports and outputs
+outputs/*
+reports/*
+
+# Keep folders
+!outputs/.gitkeep
+!reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
